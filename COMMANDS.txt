@@ -1,0 +1,41 @@
+ВЫПОЛНЯЙ КОМАНДЫ ПО ПОРЯДКУ:
+
+1. Собрать статические файлы:
+python manage.py collectstatic
+
+2. Инициализировать Git:
+git init
+
+3. Добавить все файлы:
+git add .
+
+4. Сделать коммит:
+git commit -m "Django project ready for deployment"
+
+5. Создать репозиторий на GitHub:
+   - Зайди на github.com
+   - Нажми "New" (зелёная кнопка)
+   - Назови репозиторий (например: django-deploy)
+   - НЕ ставь галочки
+   - Нажми "Create repository"
+
+6. После создания репозитория GitHub покажет команды. Выполни их:
+   (замени твой-username и твой-репозиторий на свои данные)
+   
+git remote add origin https://github.com/твой-username/твой-репозиторий.git
+git branch -M main
+git push -u origin main
+
+7. Развернуть на PythonAnywhere:
+   - Зайди на pythonanywhere.com
+   - Зарегистрируйся
+   - Dashboard → Files → загрузи проект через Git
+   - Dashboard → Web → Add a new web app
+   - Выбери Manual configuration → Python 3.11
+   - Настрой WSGI файл
+   - Перезагрузи веб-приложение
+
+ГОТОВО! Отправь преподавателю:
+- Ссылку на GitHub репозиторий
+- Ссылку на развёрнутый сайт
+
